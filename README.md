@@ -4,7 +4,7 @@ A simulated small-to-medium enterprise branch office network built and verified 
 
 ## Network Architecture & Topology
 
-[Topology.png]
+<img src="Topology.png" alt="Network Topology" width="800">
 
 The topology models a 3-department branch office connected to an upstream ISP and an external test server simulating public DNS (`8.8.8.8`):
 
@@ -77,9 +77,9 @@ ip route 0.0.0.0 0.0.0.0 203.0.113.2
 | **Guest Outbound NAT** | `Laptop4` (VLAN 30) | `8.8.8.8` (`Server0`) | ICMP Echo Reply via `203.0.113.1` | Passed |
 | **Guest Isolation ACL** | `Laptop4` (VLAN 30) | `192.168.10.10` (VLAN 10) | Blocked (`Destination host unreachable`) | Passed |
 
-[Guest_firewall_test.png]
+<img src="Guest_firewall_test.png" alt="Guest Firewall Test" width="800">
 
-[nat_and_routing.png]
+<img src="nat_and_routing.png" alt="NAT and Routing Verification" width="800">
 
 ## Troubleshooting Log (Real Issues Resolved)
 
